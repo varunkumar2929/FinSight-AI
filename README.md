@@ -6,11 +6,11 @@ Built with Python, FastAPI, Qdrant, Redis, Qwen, and Docker.
 
 ## Results
 
-I tested it on three archived RBI circulars. It answered all 18 supported questions with verified PDF citations and withheld answers on all six unsupported questions. [Evaluation notes](docs/evaluation.md)
+I tested it on three archived RBI circulars. It answered all 18 supported questions with verified PDF citations and withheld answers on all six unsupported questions. [Evaluation notes](evaluation/evaluation.md)
 
 ## Run locally
 
-Start Docker Desktop. Copy `.env.example` to `.env` and set `JWT_SECRET` to a random value of at least 32 characters. Then run:
+Start Docker Desktop. Copy `deployment/.env.example` to `.env` and set `JWT_SECRET` to a random value of at least 32 characters. Then run:
 
 ```powershell
 docker compose up --build -d --wait

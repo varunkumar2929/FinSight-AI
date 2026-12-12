@@ -2,6 +2,7 @@ services:
   api:
     build:
       context: .
+      dockerfile: deployment/Dockerfile
       args:
         INSTALL_ML: ${INSTALL_ML:-0}
     environment:

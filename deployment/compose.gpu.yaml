@@ -2,7 +2,7 @@ services:
   api:
     image: finsight_ai-api:validated-gpu
     build:
-      dockerfile: .finsight-gpu-repair/Dockerfile.validated
+      dockerfile: deployment/gpu/Dockerfile
     environment:
       OMP_NUM_THREADS: "2"
       MKL_NUM_THREADS: "2"
