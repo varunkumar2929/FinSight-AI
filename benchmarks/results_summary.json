@@ -1,0 +1,38 @@
+{
+  "scope": "Three archived RBI circulars. Development and regression cases were available during implementation.",
+  "runtime": "Docker, NVIDIA GeForce RTX 3050 Ti Laptop GPU, Qwen2.5-1.5B-Instruct NF4",
+  "original_benchmark": {
+    "cases": 24,
+    "answerable": 18,
+    "reference_passage_match": 18,
+    "withheld": 6,
+    "p50_latency_s": 5.496,
+    "p95_latency_s": 7.0
+  },
+  "plain_language_benchmark": {
+    "questions": 9,
+    "answerable_verified": 5,
+    "unsupported_withheld": 4
+  },
+  "automated_tests_passed": 32,
+  "sources": {
+    "rbi_2024_kfs.pdf": {
+      "sha256": "0a9761e2624f0b912699ed1cde33bc660dce4da429ffdd36723363b8be2e4d86",
+      "publication_date": "2024-04-15",
+      "document_status": "historical_status_not_verified",
+      "withdrawal_marker_seen": true
+    },
+    "rbi_2017_liability.pdf": {
+      "sha256": "630f68e6f25a8cdcfe942c1e20b73b0c807b1690b0536b84b1e8b61b23f64b0e",
+      "publication_date": "2017-07-06",
+      "document_status": "historical_status_not_verified",
+      "withdrawal_marker_seen": false
+    },
+    "rbi_2024_inoperative.pdf": {
+      "sha256": "57a2c540712d4a163c28d0460c2bb7bf416b593037a700fa54aa8216270a32ac",
+      "publication_date": "2024-01-01",
+      "document_status": "historical_status_not_verified",
+      "withdrawal_marker_seen": true
+    }
+  }
+}

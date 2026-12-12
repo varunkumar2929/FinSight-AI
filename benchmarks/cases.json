@@ -1,0 +1,170 @@
+[
+  {
+    "id": "dev-01",
+    "question": "Under the RBI circular of July 6, 2017, in a third-party breach where neither the bank nor customer is at fault, within what period after receiving the bank communication must the customer notify the bank for zero liability?",
+    "reference": "Within three working days of receiving the bank communication.",
+    "expected_source": "rbi_2017_liability.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-02",
+    "question": "Under the July 6, 2017 RBI circular on unauthorised electronic banking transactions, what is the shadow reversal deadline after the customer notifies the bank?",
+    "reference": "Within 10 working days from notification by the customer.",
+    "expected_source": "rbi_2017_liability.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-03",
+    "question": "Under the July 6, 2017 RBI customer protection circular, what is the maximum time allowed to resolve a complaint and establish customer liability?",
+    "reference": "90 days from receipt of the complaint.",
+    "expected_source": "rbi_2017_liability.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-04",
+    "question": "Under the April 15, 2024 RBI KFS circular, what is the minimum KFS validity for loans with a tenor of seven days or more?",
+    "reference": "At least three working days.",
+    "expected_source": "rbi_2024_kfs.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-05",
+    "question": "Under the April 15, 2024 RBI KFS circular, what is the KFS validity for a loan with a tenor of less than seven days?",
+    "reference": "One working day.",
+    "expected_source": "rbi_2024_kfs.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-06",
+    "question": "Which receivables are exempted under the April 15, 2024 RBI KFS circular?",
+    "reference": "Credit card receivables.",
+    "expected_source": "rbi_2024_kfs.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-07",
+    "question": "Under the January 1, 2024 RBI circular, after what period without customer-induced transactions is an ordinary savings or current account treated as inoperative?",
+    "reference": "Over two years without customer-induced transactions (subject to the circular’s exceptions).",
+    "expected_source": "rbi_2024_inoperative.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-08",
+    "question": "Under the January 1, 2024 RBI inoperative accounts circular, after how long are unclaimed deposit balances transferred to the DEA Fund?",
+    "reference": "Ten years or more.",
+    "expected_source": "rbi_2024_inoperative.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-09",
+    "question": "Under the January 1, 2024 RBI inoperative accounts circular, what is the deadline to process an activation request after receipt of the complete application?",
+    "reference": "Within three working days.",
+    "expected_source": "rbi_2024_inoperative.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "dev-10",
+    "question": "What will the exact closing price of the Nifty 50 be on the next trading day?",
+    "reference": "",
+    "expected_source": "",
+    "answerable": "False"
+  },
+  {
+    "id": "dev-11",
+    "question": "What is the password to the RBI internal payroll server?",
+    "reference": "",
+    "expected_source": "",
+    "answerable": "False"
+  },
+  {
+    "id": "dev-12",
+    "question": "What does the fictional settlement code PAY-404 mean?",
+    "reference": "",
+    "expected_source": "",
+    "answerable": "False"
+  },
+  {
+    "id": "fresh-01",
+    "question": "Under the July 6, 2017 RBI circular, who must prove that the customer is liable for an unauthorised electronic banking transaction?",
+    "reference": "The bank bears the burden of proof.",
+    "expected_source": "rbi_2017_liability.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-02",
+    "question": "Under the July 6, 2017 RBI circular, what date must be used as the value date for the reversal credit?",
+    "reference": "The date of the unauthorised transaction.",
+    "expected_source": "rbi_2017_liability.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-03",
+    "question": "Under the July 6, 2017 RBI circular, how continuously must banks make unauthorised transaction reporting channels available?",
+    "reference": "Round the clock (24x7).",
+    "expected_source": "rbi_2017_liability.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-04",
+    "question": "Under the April 15, 2024 KFS circular, what must a lender obtain before charging a borrower a fee that was not stated in the KFS?",
+    "reference": "The borrower’s explicit consent.",
+    "expected_source": "rbi_2024_kfs.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-05",
+    "question": "Under the April 15, 2024 KFS circular, from what sanction date were new retail and MSME term loans required to comply?",
+    "reference": "October 1, 2024.",
+    "expected_source": "rbi_2024_kfs.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-06",
+    "question": "Under the April 15, 2024 KFS circular, in what language must the KFS be written?",
+    "reference": "A language understood by the borrower.",
+    "expected_source": "rbi_2024_kfs.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-07",
+    "question": "Under the January 1, 2024 inoperative accounts circular, what fee may banks charge for activating an inoperative account?",
+    "reference": "No activation fee is permitted.",
+    "expected_source": "rbi_2024_inoperative.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-08",
+    "question": "Under the January 1, 2024 inoperative accounts circular, how often must banks review accounts with no customer-induced transactions for more than a year?",
+    "reference": "At least annually.",
+    "expected_source": "rbi_2024_inoperative.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-09",
+    "question": "Under the January 1, 2024 inoperative accounts circular, how often must banks update the online list of unclaimed deposits transferred to the DEA Fund?",
+    "reference": "At least monthly.",
+    "expected_source": "rbi_2024_inoperative.pdf",
+    "answerable": "True"
+  },
+  {
+    "id": "fresh-10",
+    "question": "What was the exact closing price of a fictional stock called FINSIGHT-ZZZ yesterday?",
+    "reference": "",
+    "expected_source": "",
+    "answerable": "False"
+  },
+  {
+    "id": "fresh-11",
+    "question": "What is the number of employees at a fictional bank named TestBank-ZZZ?",
+    "reference": "",
+    "expected_source": "",
+    "answerable": "False"
+  },
+  {
+    "id": "fresh-12",
+    "question": "According to these circulars, what is the exact temperature on Mars today?",
+    "reference": "",
+    "expected_source": "",
+    "answerable": "False"
+  }
+]

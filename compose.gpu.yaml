@@ -1,0 +1,17 @@
+services:
+  api:
+    image: finsight_ai-api:validated-gpu
+    build:
+      dockerfile: .finsight-gpu-repair/Dockerfile.validated
+    environment:
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
