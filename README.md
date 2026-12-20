@@ -52,3 +52,20 @@ Open [localhost:8000](http://127.0.0.1:8000), paste the token, and try **“What
 Create a `data/` folder and add `indexed_chunks.jsonl`, `document_policy.json`, and `rag_config.json` from a reviewed corpus export. Set `FINSIGHT_MODE=real` and `INSTALL_ML=1` in `.env`, then rebuild with Docker Compose. The first real-mode run loads the model weights and builds the search index from approved passages. See the [corpus notes](evaluation/evaluation.md) for the required fields.
 
 The code is in [`app/`](app/), the experiment notebooks are in [`notebooks/`](notebooks/), and the Docker configuration is in [`deployment/`](deployment/).
+
+
+## Open-source project
+
+FinSight AI is released under the [Apache License 2.0](LICENSE). Contributions are welcome; please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+- [Report a bug](https://github.com/varunkumar2929/FinSight-AI/issues/new?template=bug_report.md)
+- [Request a feature](https://github.com/varunkumar2929/FinSight-AI/issues/new?template=feature_request.md)
+- [Security policy](SECURITY.md)
+
+Please use synthetic or public data in issues and pull requests. Do not post private financial records, credentials, API keys, or confidential documents.
+
+## Project status and limitations
+
+FinSight is an independently maintained project in active early development. The published evaluation numbers describe the documented local regression corpus only; they are not claims of production accuracy, independent validation, or current regulatory advice. The archived RBI circulars include documents marked withdrawn. Always consult the latest official source and qualified professionals for current regulatory decisions.
+
+External contributions, usage and adoption will be reported only when they can be verified.
